@@ -56,4 +56,10 @@ public class InventoryController {
         IPage<Inventory> result = inventoryMapper.selectPage(pageParam, wrapper);
         return Result.success(result);
     }
+
+    @GetMapping("/count")
+    public Result<Long> getCount() {
+        Long count = inventoryMapper.selectCount(null);
+        return Result.success(count);
+    }
 }
