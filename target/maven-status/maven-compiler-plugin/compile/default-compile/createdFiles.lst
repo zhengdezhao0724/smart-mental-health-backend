@@ -1,0 +1,11 @@
+com\mental\config\SecurityConfig.class
+com\mental\service\AuthService.class
+com\mental\utils\JwtUtil.class
+com\mental\controller\UserController.class
+com\mental\entity\User.class
+com\mental\common\Result.class
+com\mental\config\CorsConfig.class
+com\mental\dto\LoginDTO.class
+com\mental\Application.class
+com\mental\mapper\UserMapper.class
+com\mental\controller\AuthController.class
