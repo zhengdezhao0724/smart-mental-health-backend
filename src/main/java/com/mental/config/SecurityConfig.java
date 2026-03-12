@@ -17,7 +17,7 @@ public class SecurityConfig {
             .sessionManagement().sessionCreationPolicy(SessionCreationPolicy.STATELESS)
             .and()
             .authorizeRequests()
-                .antMatchers("/api/auth/**", "/api/inventory/**").permitAll()
+                .antMatchers("/api/auth/**", "/api/inventory/**", "/api/task/**").permitAll()
                 .anyRequest().authenticated();
         return http.build();
     }
